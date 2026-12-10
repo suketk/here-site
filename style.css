@@ -1,0 +1,53 @@
+@font-face { font-family: "Alegreya"; src: url("fonts/Alegreya-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("fonts/AlegreyaSans-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("fonts/AlegreyaSans-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+
+:root {
+  --paper: #EEEDE6;
+  --ink: #1F241F;
+  --ink-muted: #5D6359;
+  --line: #D3D2C8;
+  --moss: #4A5E43;
+  --sun: #A8741F;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 18px/1.6 "Alegreya Sans", Georgia, serif;
+  font-variant-numeric: lining-nums;
+  padding: 48px 20px 80px;
+}
+
+main { max-width: 640px; margin: 0 auto; }
+
+.logo { display: block; height: 40px; margin-bottom: 48px; }
+.logo img { height: 100%; }
+
+h1, h2 { font-family: "Alegreya", Georgia, serif; font-weight: 500; line-height: 1.2; }
+h1 { font-size: 2.2rem; margin: 0 0 8px; }
+h2 { font-size: 1.35rem; margin: 40px 0 8px; }
+
+.meta, .eyebrow { color: var(--ink-muted); }
+.eyebrow {
+  font-weight: 700; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase;
+}
+
+p, li { margin: 0 0 12px; }
+ul { padding-left: 20px; }
+li::marker { color: var(--moss); }
+
+a { color: var(--moss); text-underline-offset: 3px; }
+
+.lede { font-family: "Alegreya", Georgia, serif; font-size: 1.6rem; line-height: 1.3; margin: 0 0 24px; }
+
+footer {
+  max-width: 640px; margin: 64px auto 0; padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-muted); font-size: 0.9rem;
+  display: flex; flex-wrap: wrap; gap: 8px 24px;
+}
+footer a { color: var(--ink-muted); }
